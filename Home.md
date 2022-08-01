@@ -1,6 +1,6 @@
 #  answer to question 6 part 3 :
 
-![שאלה 6 שלב 3](https://user-images.githubusercontent.com/102703114/182213611-8c32a689-0c40-4b1f-ab3b-d7b3420b489f.png)
+![q6 p3](https://user-images.githubusercontent.com/102703114/182219933-6d491483-33f4-4efe-9edd-bca89936f333.jpg)
 
 ## answer to question 3 part 3 :
  
