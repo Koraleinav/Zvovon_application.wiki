@@ -4,7 +4,7 @@
 
 ## answer to question 3 part 3 :
  
-![שאלה 3 שלב 3](https://user-images.githubusercontent.com/102703114/182213725-11599c9e-402a-41b0-a487-dfc7fc08b861.PNG)
+![q3 p3](https://user-images.githubusercontent.com/102703114/182215306-a647a43c-70f8-4b8b-b546-0c3a06b90153.jpg)
 
 ### answer to question 4 part 4:
 
