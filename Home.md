@@ -8,5 +8,5 @@
 
 ### answer to question 4 part 2:
 
-![q4 p2](https://user-images.githubusercontent.com/102703114/182220242-3109a0a3-abe6-4514-9eae-a04d1a9605dd.png)
+![q4 p2!](https://user-images.githubusercontent.com/102703114/182223223-bfa5e569-07c7-40ce-b87b-268cede4b512.png)
 
